@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{38a2672a-0c45-4b82-96e3-4c70ea577dca}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cr72c_cd" select="1" icon="1" preview="1">
+        <row name="result" id="cr72c_addressid">
+          <cell name="cr72c__5" width="100" />
+          <cell name="cr72c__9" width="100" />
+          <cell name="cr72c__12" width="160" />
+          <cell name="cr72c__14" width="160" />
+          <cell name="cr72c__8" width="120" />
+          <cell name="cr72c__3" width="260" />
+          <cell name="cr72c__2" width="220" />
+          <cell name="cr72c_cd" width="120" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cr72c_address">
+          <attribute name="cr72c_addressid" />
+          <attribute name="cr72c_cd" />
+          <attribute name="cr72c__5" />
+          <attribute name="cr72c__9" />
+          <attribute name="cr72c__12" />
+          <attribute name="cr72c__14" />
+          <attribute name="cr72c__8" />
+          <attribute name="cr72c__3" />
+          <attribute name="cr72c__2" />
+          <order attribute="cr72c_cd" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなAddresss" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

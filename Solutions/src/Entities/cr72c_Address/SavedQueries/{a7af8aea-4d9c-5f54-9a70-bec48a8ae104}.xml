@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{a7af8aea-4d9c-5f54-9a70-bec48a8ae104}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="cr72c__5" select="1" icon="1" preview="1"><row name="result" id="cr72c_addressid">
+      <cell name="cr72c__5" width="100" /><cell name="cr72c__9" width="100" /><cell name="cr72c__12" width="160" /><cell name="cr72c__14" width="160" /><cell name="cr72c__8" width="120" /><cell name="cr72c__3" width="260" /><cell name="cr72c_cd_5" width="120" /><cell name="cr72c_cd" width="120" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="cr72c_address">
+      <attribute name="cr72c_addressid" /><attribute name="cr72c__5" /><attribute name="cr72c__9" /><attribute name="cr72c__12" /><attribute name="cr72c__14" /><attribute name="cr72c__8" /><attribute name="cr72c__3" /><attribute name="cr72c_cd_5" /><attribute name="cr72c_cd" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /><condition attribute="cr72c__7" operator="eq" value="1" /></filter>
+      <order attribute="cr72c__5" descending="false" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="廃止された住所" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
